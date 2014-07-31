@@ -11,8 +11,14 @@ Tools for working with Python
   * Canopy (https://www.enthought.com/products/canopy)
   * Idle (https://docs.python.org/2/library/idle.html)
 
-* Pdb -- A debugging tool built into many Python shells and IDE's
+* Pdb (https://docs.python.org/2/library/pdb.html) --  A debugging tool built into many Python shells and IDE's
 
-* Pylint, etc.-- Automatic code checking
+* Automatic code checking
+  * Pyflakes (https://launchpad.net/pyflakes)
+  * Pylint (http://www.pylint.org)
+  * pep8 (https://pypi.python.org/pypi/pep8)
+  * Pychecker (http://pychecker.sourceforge.net)
 
 * Python environments for text editors -- modes for Emacs and Vim
+  * Emacs [modes](http://www.emacswiki.org/emacs/PythonProgrammingInEmacs)
+  * Vim [modes](https://github.com/klen/python-mode)
