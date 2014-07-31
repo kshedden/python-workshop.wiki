@@ -1,1 +1,0 @@
-To be able to keep up with this workshop you should have some previous experience with a language like Python, R, Matlab, Perl, C, or Java.  If you have only used GUI-driven applications like Excel or SPSS you are welcome to attend, but you probably will struggle to follow the workshop.
