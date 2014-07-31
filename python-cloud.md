@@ -5,4 +5,4 @@ Using Python for data analysis in the cloud
 
 * [https://cloud.sagemath.com](Sage math cloud) -- more capacity than Wakari but a bit harder to use, uses both IPython notebook and their own notebook format.  Possible, but a bit tricky to configure beyond the defaults.
 
-* The SCS servers (scs.itd.umich.edu) -- a U-M internal service, "old school cloud" is a couple of Linux servers.  Need to learn how to work in an ssh window and use terminal tools like text editors (Emacs or Vim).  Currently lacks an updated Python distribution with libraries discussed here, but it is possible to install it all in "userspace".
+* The SCS servers (scs.itd.umich.edu) -- a U-M internal service, "old school cloud" is a couple of Linux servers.  To use this, you need to learn how to work in an ssh window and use terminal tools like text editors (Emacs or Vim).  This currently lacks an updated Python distribution with all the libraries discussed here, but it is possible to install everything in "userspace".
