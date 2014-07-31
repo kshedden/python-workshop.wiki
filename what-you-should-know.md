@@ -14,6 +14,12 @@ You are probably ready for the workshop if you are familiar with the following c
 
 * Defining a function as an input/output relationship
 
+* Passing function arguments as "values" versus "references"
+
+* What happens when a function calls another function?
+
+* What happens when a function call appears in a loop?
+
 * Return values and side effects of a function
 
 * Scope of variables in a computer program (i.e. local/global scope)
