@@ -1,3 +1,5 @@
+### Installing from a distribution
+
 Installing Python and the libraries used in this workshop from scratch is possible, but challenging and time consuming.  The easiest way to get up and running quickly with Python is to either use a cloud service, or to install a single integrated Python distribution.  Here are some Python distributions that are suitable for data analytic work:
 
 * Enthought Canopy (https://www.enthought.com/products/canopy)
@@ -33,18 +35,12 @@ python setup.py install
 
 Note that the gunzip and tar steps may differ depending on the archive format (.tar.gz, .tar.bz2, .tar.xz, .zip).  They python command in step 4 should use whichever Python installation on your system you want to be able to use the libraries (i.e. if you have installed several Pythons, you need to use the right one here).
 
+### Installing using a package manager
 
-* Install core Python, libraries, and tools from source
+If you use a Linux distribution like Ubuntu, you can use your package manager (yum, apt-get, etc.) to download Python (which should already be present), and the various libraries (which generally are not part of the Linux distribution).
 
-  * gunzip, tar -xvf, ./configure, make, install
+### Installing using binaries
 
-    python setup.py build
+If you use Windows and have administrator access to your system, you can scour the web for the core language and various libraries in executable (*.exe) format, and install them by running them (double click on the *.exe).
 
-* Install binaries one-by-one
-
-  * Using a package manager:
-
-       Ubuntu?
-
-    * Find and run the exe files for Windows
-
+Many up-to-date windows packages for Python are here: (http://www.lfd.uci.edu/~gohlke/pythonlibs)
