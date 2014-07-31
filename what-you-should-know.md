@@ -1,3 +1,5 @@
+## What you should know to benefit from attending this workshop
+
 To be able to keep up with this workshop, you should have some amount of previous experience with a programming language like Python, R, Matlab, Perl, C, or Java.  If you have only used GUI-driven applications like Excel or SPSS you are welcome to attend the workshop, but you probably will struggle to follow the workshop contents.
 
 You are probably ready for the workshop if you are familiar with the following concepts, either abstractly or in the context of some programming language (not necessarily in Python):
