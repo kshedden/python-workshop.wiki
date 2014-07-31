@@ -1,8 +1,8 @@
 Using Python for data analysis in the cloud
 -------------------------------------------
 
-* [https://www.wakari.io](Wakari) -- a commercial service provided by Continuum Analytics, provides free accounts for exploration.  Their free accounts are often unusuable during busy times of day, and their system is too slow for most real analyses.  However it is quite useful for learning, teaching, and training.  Uses IPython notebook.  Fairly easy to configure your own environment (e.g. Python libraries).
+* [https://www.wakari.io](Wakari) -- a commercial service provided by Continuum Analytics.  They provide free accounts, but these are often unusable during busy times of day, and their free system is too slow for most real analyses.  However it is quite useful for learning, teaching, and training.  The system exclusively uses the IPython notebook.  It is fairly easy to configure your own environment (e.g. loading non-standard Python libraries).
 
-* [https://cloud.sagemath.com](Sage math cloud) -- more capacity than Wakari but a bit harder to use, uses both IPython notebook and their own notebook format.  Possible, but a bit tricky to configure beyond the defaults.
+* [https://cloud.sagemath.com](Sage math cloud) -- this service seems to have more capacity than Wakari but is a bit harder to use.  They use both the IPython notebook and their own notebook format.  It is possible, but a bit tricky to configure beyond the defaults.
 
-* The SCS servers (scs.itd.umich.edu) -- a U-M internal service, "old school cloud" is a couple of Linux servers.  To use this, you need to learn how to work in an ssh window and use terminal tools like text editors (Emacs or Vim).  This currently lacks an updated Python distribution with all the libraries discussed here, but it is possible to install everything in "userspace".
+* The SCS servers (scs.itd.umich.edu) -- a U-M internal service, the "old school cloud" is a set of Linux servers.  To use this system, you need to learn how to use ssh to connect to a remote machine, and use terminal tools like text editors (Emacs or Vim).  These machines currently lack an updated Python distribution with all the libraries discussed here, but it is possible to install everything in "userspace".
