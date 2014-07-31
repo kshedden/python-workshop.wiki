@@ -22,7 +22,13 @@ make
 make install
 ```
 
-Note that you need to have root access to do this.  If you do not have root access, it is possible to install everything in an arbitrary location by using "./configure --prefix=/path/to/location".  If you install Python in a non-standard location you will need to use the full path to the executable to launch it (or make an alias in your .bashrc).
+Note that you need to have root access on the machine to do this.  If you do not have root access, it is possible to install everything in an arbitrary location by using 
+
+```
+./configure --prefix=/path/to/location
+```  
+
+If you install Python in a non-standard location you will need to use the full path to the executable to launch it (or make an alias in your .bashrc or other shell configuration file).
 
 Next you need to install each of the core libraries.  Briefly, download an archive file for each, e.g. numpyxxx.tar.gz, then
 
