@@ -5,7 +5,11 @@ Tools for working with Python
 
 * The IPython notebook (http://ipython.org/notebook.html) -- cell-based manipulation of Python code, runs in a browser
 
-* Integrated Development Environments (IDEs) -- Spyder (http://code.google.com/p/spyderlib), IEP (http://code.google.com/p/iep), Canopy (https://www.enthought.com/products/canopy), Idle (https://docs.python.org/2/library/idle.html)
+* Integrated Development Environments (IDEs) 
+  * Spyder (http://code.google.com/p/spyderlib) 
+  * IEP (http://code.google.com/p/iep) 
+  * Canopy (https://www.enthought.com/products/canopy)
+  * Idle (https://docs.python.org/2/library/idle.html)
 
 * Pdb -- A debugging tool built into many Python shells and IDE's
 
