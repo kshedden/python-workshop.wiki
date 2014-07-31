@@ -7,7 +7,7 @@ Tools for working with Python
 
 * Integrated Development Environments (IDEs) 
   * Spyder (http://code.google.com/p/spyderlib) 
-  * IEP (http://code.google.com/p/iep) 
+  * IEP (http://iep-project.org) 
   * Canopy (https://www.enthought.com/products/canopy)
   * Idle (https://docs.python.org/2/library/idle.html)
 
