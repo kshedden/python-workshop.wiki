@@ -31,7 +31,7 @@ cd numpyxxx
 python setup.py install 
 ``` 
 
-Note that the gunzip and tar steps may differ depending on the archive format (.tar.gz, .tar.bz2, .tar.xz, .zip).  They python command in step 4 should use whichever Python installation on your system you want to use the libraries (i.e. if you have installed several Pythons, you need to use the right one here).
+Note that the gunzip and tar steps may differ depending on the archive format (.tar.gz, .tar.bz2, .tar.xz, .zip).  They python command in step 4 should use whichever Python installation on your system you want to be able to use the libraries (i.e. if you have installed several Pythons, you need to use the right one here).
 
 
 * Install core Python, libraries, and tools from source
