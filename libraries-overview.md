@@ -9,7 +9,7 @@ An advantage of the "loosely coupled" approach is that it will be possible, as n
 
 Here are the libraries we will discuss in this workshop:
 
-__Numpy__ : array processing, front end to a subset of Lapack, provides functionality similar to Matlab and R (but with some different Syntax).
+__Numpy__ : array processing, front end to a subset of Lapack, provides functionality similar to Matlab and R (but with some different syntax).
 
 __Matplotlib__ : base graphics, more an API than a high-level graphing environment
 
