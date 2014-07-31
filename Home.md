@@ -15,10 +15,12 @@ __Day 3:__ Linear regression and generalized linear models using Statsmodels, Sc
 
 ## Index of topics
 
-* [[What you should know before the workshop | what-you-should-know]]
+* [[What you should know before attending the workshop | what-you-should-know]]
 * Overview of the Python ecosystem
-  * (Core language)[core-language]
-  * Libraries
-  * Tools
+  * [[Core language | core-language-overview]]
+  * [[Libraries | libraries-overview]]
+  * [[Tools | tools-overview]]
 * Where and how to get started
+  * [[Installation on your machine | python-installation]]
+  * [[Working in the cloud | python-cloud]]
 
