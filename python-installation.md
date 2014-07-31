@@ -10,23 +10,27 @@ Installing Python and the libraries used in this workshop from scratch is possib
 
 ### Installing Python from source
 
-If you use Linux or MacOS, you can install core Python by downloading the source tarball (pythonxxx.tar.gz) from (https://www.python.org/downloads), and following these steps (change pythonxxx to the specific file name):
+If you use Linux or MacOS, you can install core Python by first downloading the source tarball (pythonxxx.tar.gz) from (https://www.python.org/downloads), then following these steps (change pythonxxx to the specific file name):
 
+```
 tar --xz -xvf pythonxxx.tar.xz
 cd pythonxxx
 ./configure
 make
 make install
+```
 
-Note that you need to have root access to do this.  If you do not have root access, it is possible to install everything in an arbitrary location by using "./configure --prefix=/path/to/location".  If you install Python in a non-standard location you will need to use the full path to the executable to lauunch it (or make an alias in your .bashrc).
+Note that you need to have root access to do this.  If you do not have root access, it is possible to install everything in an arbitrary location by using "./configure --prefix=/path/to/location".  If you install Python in a non-standard location you will need to use the full path to the executable to launch it (or make an alias in your .bashrc).
 
 Next you need to install each of the core libraries.  Briefly, download an archive file, e.g. numpyxxx.tar.gz, then
 
+```
 gunzip numpyxxx.tar.gz
 tar -xvf  numpyxxx.tar
 cd numpyxxx
 python setup.py install 
- 
+``` 
+
 Note that the gunzip and tar steps may differ depending on the archive format (.tar.gz, .tar.bz2, .tar.xz, .zip).  They python command in step 4 should use whichever Python installation on your system you want to use the libraries (i.e. if you have installed several Pythons, you need to use the right one here).
 
 
