@@ -20,5 +20,5 @@ Tools for working with Python
   * Pychecker (http://pychecker.sourceforge.net)
 
 * Python environments for text editors -- modes for Emacs and Vim
-  * Emacs [modes](http://www.emacswiki.org/emacs/PythonProgrammingInEmacs)
-  * Vim [modes](https://github.com/klen/python-mode)
+  * [Emacs modes](http://www.emacswiki.org/emacs/PythonProgrammingInEmacs)
+  * [Vim modes](https://github.com/klen/python-mode)
