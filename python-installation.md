@@ -41,7 +41,7 @@ An alternative way to install the libraries (but not Python itself) is to use pi
 
 If you use a Linux distribution like Ubuntu, you can use your package manager (yum, apt-get, etc.) to download Python (which should already be present), and the various libraries (which generally are not part of the Linux distribution).
 
-### Installing using binaries
+### Installing on Windows using binaries
 
 If you use Windows and have administrator access to your system, you can scour the web for the core language and various libraries in executable (*.exe) format, and install them by running them (double click on the *.exe).
 
