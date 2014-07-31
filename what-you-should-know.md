@@ -4,6 +4,8 @@ To be able to keep up with this workshop, you should have some amount of previou
 
 You are probably ready for the workshop if you are familiar with the following concepts, either abstractly or in the context of some programming language (not necessarily in Python):
 
+* The difference between a "primitive" and "compound" data value
+
 * The differences among floating point, integer, and character values
 
 * Variables in a computer program -- the difference between a variable's name and its storage (i.e. references versus values).
