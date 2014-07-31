@@ -24,7 +24,7 @@ make install
 
 Note that you need to have root access to do this.  If you do not have root access, it is possible to install everything in an arbitrary location by using "./configure --prefix=/path/to/location".  If you install Python in a non-standard location you will need to use the full path to the executable to launch it (or make an alias in your .bashrc).
 
-Next you need to install each of the core libraries.  Briefly, download an archive file, e.g. numpyxxx.tar.gz, then
+Next you need to install each of the core libraries.  Briefly, download an archive file for each, e.g. numpyxxx.tar.gz, then
 
 ```
 gunzip numpyxxx.tar.gz
@@ -34,6 +34,8 @@ python setup.py install
 ``` 
 
 Note that the gunzip and tar steps may differ depending on the archive format (.tar.gz, .tar.bz2, .tar.xz, .zip).  They python command in step 4 should use whichever Python installation on your system you want to be able to use the libraries (i.e. if you have installed several Pythons, you need to use the right one here).
+
+An alternative way to install the libraries (but not Python itself) is to use pip (https://pypi.python.org/pypi/pip).  We won't provide details on this here, see the pip web page for instructions.
 
 ### Installing using a package manager
 
