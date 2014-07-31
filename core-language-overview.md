@@ -2,7 +2,7 @@
 
 There are many excellent Python tutorials on the web.  We will not attempt to provide another one here.  Some of our favorites are:
 
-[http://en.wikibooks.org/wiki/Non-Programmer's_Tutorial_for_Python](Non-Programmer's Tutorial for Python)
+[Non-Programmer's Tutorial for Python](http://en.wikibooks.org/wiki/Non-Programmer's_Tutorial_for_Python)
 
 [https://docs.python.org/2/tutorial](The official Python tutorial)
 
