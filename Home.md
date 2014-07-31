@@ -1,7 +1,7 @@
 Python for data management and analysis
 ---------------------------------------
 
-### A workshop for University of Michigan Researchers co-sponsored by CSCAR (cscar.research.umich.edu) and ARC (arc.research.umich.edu)
+__This site contains the materials used in a workshop for University of Michigan Researchers co-sponsored by CSCAR (http://cscar.research.umich.edu) and ARC (http://arc.research.umich.edu).__
 
 ### Tentative schedule
 
@@ -10,4 +10,13 @@ __Day 1:__ Review of the Python core language and the Numpy array processing lib
 __Day 2:__  Reading and parsing structured text files.  Pandas for data management and reporting.  Managing complex and non-standard data sets.  Matplotlib for producing graphical summaries. More advanced numerical calculations with Numpy.
 
 __Day 3:__ Linear regression and generalized linear models using Statsmodels, Scripting a data analysis.  Simple simulations. 
+
+### Index of topics
+
+* (What you should know before the workshop)[what-you-should-know]
+* Overview of the Python ecosystem
+  * (Core language)[core-language]
+  * Libraries
+  * Tools
+* Where and how to get started
 
