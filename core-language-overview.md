@@ -2,9 +2,9 @@
 
 There are many excellent Python tutorials on the web.  We will not attempt to provide another one here.  Some of our favorites are:
 
-[Non-Programmer's Tutorial for Python](http://en.wikibooks.org/wiki/Non-Programmer's_Tutorial_for_Python)
+[The official Python tutorial](https://docs.python.org/2/tutorial)
 
-[https://docs.python.org/2/tutorial](The official Python tutorial)
+[Non-Programmer's Tutorial for Python](http://en.wikibooks.org/wiki/Non-Programmer's_Tutorial_for_Python)
 
 ### How is Python related to other numerical computing environments?
 
