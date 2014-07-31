@@ -36,4 +36,4 @@ There are many small changes and a few large changes from Python 2 to Python 3. 
 
 Many general-purpose Python users switched from version 2 to version 3 long ago.  Users of Python for scientific research have been much slower to switch versions.  But currently most key scientific libraries work in Python 3, and scientific Python users are beginning to switch to Python 3 in large numbers.  
 
-Python 2 development is frozen at version 2.7.  Some bug fixes will be backported, but all interesting future development and improvement will take place in the 3 series.
+Python 2 development is frozen at version 2.7.  Some bug fixes will be backported, but all interesting future development and improvement will take place in the Python 3 series.
