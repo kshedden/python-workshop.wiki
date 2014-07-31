@@ -43,4 +43,4 @@ If you use a Linux distribution like Ubuntu, you can use your package manager (y
 
 If you use Windows and have administrator access to your system, you can scour the web for the core language and various libraries in executable (*.exe) format, and install them by running them (double click on the *.exe).
 
-Many up-to-date windows packages for Python are here: (http://www.lfd.uci.edu/~gohlke/pythonlibs)
+Many up-to-date windows packages for Python are here: http://www.lfd.uci.edu/~gohlke/pythonlibs
