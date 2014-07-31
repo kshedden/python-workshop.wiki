@@ -3,7 +3,7 @@ Python for data management and analysis
 
 __This site contains the materials used in a three-day workshop for University of Michigan researchers co-sponsored by CSCAR (http://cscar.research.umich.edu) and ARC (http://arc.research.umich.edu).__
 
-__Note: this website is under construction until the workshop takes place on August 12-14, 2014.  Feel free to explore, but much of the content is currently incomplete and disorganized.  If you are considering attending the workshop, you will find some materials below that will help you decide whether the workshop is appropriate for your needs, and that will help you prepare for it.__
+__Note: this website is under construction until the workshop takes place on August 12-14, 2014.  Feel free to explore, but much of the content is currently incomplete and disorganized.  If you are considering attending the workshop, you will find some materials below that will help you decide whether the workshop is appropriate for your needs.  These materials will also help you prepare for the workshop so that you can get the most out of it.__
 
 ## Schedule
 
