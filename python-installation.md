@@ -1,6 +1,6 @@
 ### Installing from a distribution
 
-Installing Python and the libraries used in this workshop from scratch is possible, but challenging and time consuming.  The easiest way to get up and running quickly with Python is to either use a cloud service, or to install a single integrated Python distribution.  Here are some Python distributions that are suitable for data analytic work:
+Installing Python and the libraries used in this workshop from scratch is possible, but challenging and time consuming.  The easiest way to get up and running quickly with Python is to either use a cloud service, or to install a bundled distribution of the scientific Python stack.  Here are some Python distributions that are suitable for data analytic work:
 
 * Enthought Canopy (https://www.enthought.com/products/canopy)
 
