@@ -23,3 +23,11 @@ The data are available [here](http://www.ncbi.nlm.nih.gov/sites/GDSbrowser?acc=G
 
 * [Differential expression analysis]
 (http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/GDS1615/differential_expression.ipynb)
+
+## Analysis of nation-level fertility trends
+
+The data are available [here](http://github.com/kshedden/python-workshop/blob/master/WB-Fertility/wb_fertility.csv).
+
+* [PCA]
+(http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/WB-Fertility/WB_fertility_factor.ipynb)
+
