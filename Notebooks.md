@@ -3,6 +3,8 @@ Data management and analysis in Python
 
 This is a collection of IPython notebooks demonstrating a variety of techniques for data management and analysis.
 
+This page mainly contains links to the notebooks.  More detailed information about the various analyses is contained in the notebooks themselves.
+
 ## US 2012 Medicare data
 
 The data can be obtained [here](http://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/Medicare-Provider-Charge-Data/Physician-and-Other-Supplier.html).  The first script below can be used to produce state-level data files that are used in the subsequent scripts.
