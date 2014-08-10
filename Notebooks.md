@@ -1,8 +1,17 @@
-[Subset data by state](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Medicare/state_subset.ipynb)
+Data management and analysis in Python
+======================================
 
-[Identify high payment providers](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Medicare/high_payment_providers.ipynb)
+This is a collection of IPython notebooks demonstrating a variety of techniques for data management and analysis.
 
-[Compare provider types by state](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Medicare/compare_provider_types_state.ipynb)
+## US 2012 Medicare data
+
+The data can be obtained [here](http://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/Medicare-Provider-Charge-Data/Physician-and-Other-Supplier.html).  The first script below can be used to produce state-level data files that are used in the subsequent scripts.
+
+* [Subset data by state](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Medicare/state_subset.ipynb)
+
+* [Identify high payment providers](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Medicare/high_payment_providers.ipynb)
+
+* [Compare provider types by state](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Medicare/compare_provider_types_state.ipynb)
 
 [Associations between provider types and service types](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Medicare/provider_service_assoc.ipynb)
 
