@@ -13,5 +13,5 @@ The data can be obtained [here](http://www.cms.gov/Research-Statistics-Data-and-
 
 * [Compare provider types by state](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Medicare/compare_provider_types_state.ipynb)
 
-[Associations between provider types and service types](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Medicare/provider_service_assoc.ipynb)
+* [Associations between provider type and service type](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Medicare/provider_service_assoc.ipynb)
 
