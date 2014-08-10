@@ -5,7 +5,7 @@ This is a collection of IPython notebooks demonstrating a variety of techniques 
 
 This page mainly contains links to the notebooks.  More detailed information about the various analyses is contained in the notebooks themselves.
 
-## US 2012 Medicare data
+## US 2012 Medicare payment data
 
 The data can be obtained [here](http://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/Medicare-Provider-Charge-Data/Physician-and-Other-Supplier.html).  The first script below can be used to produce state-level data files that are used in the subsequent scripts.
 
@@ -17,3 +17,4 @@ The data can be obtained [here](http://www.cms.gov/Research-Statistics-Data-and-
 
 * [Associations between provider type and service type](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Medicare/provider_service_assoc.ipynb)
 
+## Comparison of gene expression in ulcerative colitis and Chron's disease patients
