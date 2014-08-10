@@ -18,3 +18,8 @@ The data can be obtained [here](http://www.cms.gov/Research-Statistics-Data-and-
 * [Associations between provider type and service type](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Medicare/provider_service_assoc.ipynb)
 
 ## Comparison of gene expression in ulcerative colitis and Chron's disease patients
+
+The data are available [here](http://www.ncbi.nlm.nih.gov/sites/GDSbrowser?acc=GDS1615).
+
+* [Differential expression analysis]
+(http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/GDS1615/differential_expression.ipynb)
