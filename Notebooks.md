@@ -19,7 +19,7 @@ The data can be obtained [here](http://www.cms.gov/Research-Statistics-Data-and-
 
 ## Comparison of gene expression in ulcerative colitis and Chron's disease patients
 
-The data are available [here](http://www.ncbi.nlm.nih.gov/sites/GDSbrowser?acc=GDS1615).
+The data are available from the NCBI Gene Expression Omnibus (GEO) [here](http://www.ncbi.nlm.nih.gov/sites/GDSbrowser?acc=GDS1615).
 
 * [Differential expression analysis]
 (http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/GDS1615/differential_expression.ipynb)
