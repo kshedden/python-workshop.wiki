@@ -1,7 +1,7 @@
 Using Python for data analysis in the cloud
 -------------------------------------------
 
-Several services allow you to use Python without installing any software on your own machine.  These services provide servers on which a version of the scientific Python stack is installed.  Users connect to these services through a web interface.  Many people see this approach as the future of scientific computing, but the current generation of cloud computing services for scientific Python has some limitations.  Nevertheless, it is usable, especially for training and learning.
+Several services allow you to use Python without installing any software on your own machine.  These services provide servers on which a version of the scientific Python stack is installed.  Users connect to these services through a web interface, so all you need to use them is a computer with a web browser.  Many people see this approach as the future of scientific computing, but the current generation of cloud computing services for scientific Python has some limitations.  Nevertheless, it is usable, especially for training and learning.
 
 * [https://cloud.sagemath.com](Sage math cloud) -- this service provides both the IPython notebook and their own notebook format.  In addition to Python, they provide R, C, Fortran, and several other tools.  Currently all accounts are free.  We have seen some service degradation in mid-day.
 
