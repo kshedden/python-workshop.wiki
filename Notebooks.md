@@ -26,7 +26,7 @@ The data are available [here](http://www.ncbi.nlm.nih.gov/sites/GDSbrowser?acc=G
 
 ## Analysis of nation-level fertility trends
 
-The data are available from the World Bank [here](http://github.com/kshedden/python-workshop/blob/master/WB-Fertility/wb_fertility.csv).
+The data are available from the World Bank [here](http://data.worldbank.org/indicator/SP.DYN.TFRT.IN).
 
 * [PCA]
 (http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/WB-Fertility/WB_fertility_factor.ipynb)
