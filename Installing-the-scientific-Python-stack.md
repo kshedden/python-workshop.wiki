@@ -30,7 +30,7 @@ Note that you need to have root access on the machine to do this.  If you do not
 
 If you install Python in a non-standard location you will need to use the full path to the executable to launch it (or make an alias in your .bashrc or other shell configuration file).
 
-Next you need to install each of the core libraries.  Briefly, download an archive file for each, e.g. numpyxxx.tar.gz, then
+Next you need to install each of the core libraries.  Briefly, download an archive file for each library, e.g. numpyxxx.tar.gz, then
 
 ```
 gunzip numpyxxx.tar.gz
@@ -39,7 +39,7 @@ cd numpyxxx
 python setup.py install 
 ``` 
 
-Note that the gunzip and tar steps may differ depending on the archive format (.tar.gz, .tar.bz2, .tar.xz, .zip).  They python command in step 4 should use whichever Python installation on your system you want to be able to use the libraries (i.e. if you have installed several Pythons, you need to use the right one here).
+Note that the gunzip and tar steps may differ depending on the archive format (.tar.gz, .tar.bz2, .tar.xz, .zip).  The `python` command in step 4 should invoke whichever Python installation on your system you want to link to the libraries (i.e. if you have installed several Pythons, you need to use the right one here).
 
 An alternative way to install the libraries (but not Python itself) is to use pip (https://pypi.python.org/pypi/pip).  We won't provide details on this here, see the pip web page for instructions.
 
@@ -49,6 +49,6 @@ If you use a Linux distribution like Ubuntu, you can use your package manager (y
 
 ### Installing on Windows using binaries
 
-If you use Windows and have administrator access to your system, you can scour the web for the core language and various libraries in executable (*.exe) format, and install them by running them (double click on the *.exe).
+If you use Windows and have administrator access to your system, you can scour the web for the core language and various libraries in self-extracting executable (*.exe) format, and install them by running them (double click on the *.exe).
 
-Many up-to-date windows packages for Python are here: http://www.lfd.uci.edu/~gohlke/pythonlibs
+A good resource for up-to-date windows packages for Python is: http://www.lfd.uci.edu/~gohlke/pythonlibs
