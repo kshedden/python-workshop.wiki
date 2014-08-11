@@ -13,3 +13,4 @@ We will briefly review how U-M researchers can access Python, including using U-
 
 All course materials will be available through this wiki.  Feel free to look around to get a sense of what we will be covering.  The materials will be under development until the workshop begins.
 
+This is an informal workshop, there is no registration. 
