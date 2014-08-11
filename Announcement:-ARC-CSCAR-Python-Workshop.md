@@ -3,7 +3,7 @@ Free Python Data Management and Analysis Workshop for U-M Researchers
 
 ARC and CSCAR are co-sponsoring a free workshop open to all members of the U-M community.  The focus of the workshop will be using Python in research involving data processing and analysis.
 
-The workshop will be held August 19, 20, and 21 (Tuesday, Wednesday, and Thursday) in room 335 West Hall.
+The workshop will be held August 19, 20, and 21 (Tuesday, Wednesday, and Thursday) from 10-1 each day in room 335 West Hall.
 
 This is an intermediate-level workshop intended for people who have some programming experience in a statistical package or data processing language (e.g. R, Matlab, Stata).  Prior experience with Python is helpful but not required.  You may bring your own laptop if you wish to experiment with the examples during the workshop, but this is not required.  The lecture room does not have computers.
 
