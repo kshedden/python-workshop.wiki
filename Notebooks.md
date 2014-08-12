@@ -31,3 +31,11 @@ The data are available from the World Bank [here](http://data.worldbank.org/indi
 * [PCA]
 (http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/WB-Fertility/WB_fertility_factor.ipynb)
 
+## National Health and Nutrition Examination Survey (NHANES)
+
+The data are available from the NHANES web site: http://www.cdc.gov/nchs/nhanes.htm
+
+* [Scatterplot smoothing](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/NHANES/smoothing.ipynb)
+
+* [Linear regression](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/NHANES/linear_regression.ipynb)
+
