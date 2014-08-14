@@ -5,6 +5,12 @@ This is a collection of IPython notebooks demonstrating a variety of techniques 
 
 This page mainly contains links to the notebooks.  More detailed information about the various analyses is contained in the notebooks themselves.
 
+## Language and library basics
+
+This section contains notebooks that are not tied to specific data sets.
+
+* [Subset data by state](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Basic/Indexing_arrays_and_matrices.ipynb)
+
 ## US 2012 Medicare payment data
 
 The data can be obtained [here](http://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/Medicare-Provider-Charge-Data/Physician-and-Other-Supplier.html).  The first script below can be used to produce state-level data files that are used in the subsequent scripts.
