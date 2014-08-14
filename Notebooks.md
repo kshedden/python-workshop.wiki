@@ -9,7 +9,7 @@ This page mainly contains links to the notebooks.  More detailed information abo
 
 This section contains notebooks that are not tied to specific data sets.
 
-* [Subset data by state](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Basic/Indexing_arrays_and_matrices.ipynb)
+* [Indexing and slicing](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Basic/Indexing_arrays_and_matrices.ipynb)
 
 ## US 2012 Medicare payment data
 
