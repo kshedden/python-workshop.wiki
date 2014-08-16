@@ -3,8 +3,6 @@ Data management and analysis in Python
 
 This is a collection of IPython notebooks demonstrating a variety of techniques for data management and analysis.
 
-This page mainly contains links to the notebooks.  More detailed information about the various analyses is contained in the notebooks themselves.
-
 ## Language and library basics
 
 This section contains notebooks that are not tied to specific data sets.
