@@ -7,7 +7,7 @@ __Note: this website is under construction until the workshop takes place on Aug
 
 ## Schedule
 
-On day 1, we will give a brief overview of the core Python language, libraries, and tools, discuss how to installing the Python stack on a computer, and demonstrate using Python in the cloud.  We will then provide complete basic data analysis, probably using the Medicare data: loading data, calculating summaries, producing graphs, fitting a model.
+On day 1, we will give a brief overview of the core Python language, libraries, and tools, discuss how to installing the Python stack on a computer, and demonstrate using Python in the cloud.  We will then walk through a complete basic data analysis using the Medicare payment data.
 
 Days 2 and 3 will progress through a series of case studies drawn from [our collection](Notebooks).
 
