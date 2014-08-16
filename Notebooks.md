@@ -45,6 +45,8 @@ The data are available from the NHANES web site: http://www.cdc.gov/nchs/nhanes.
 
 ## Births and deaths of notable individuals
 
+The raw data are available from the Supplementary materials of [this](http://www.sciencemag.org/content/345/6196/558.full) article.
+
 * Small data conversion [script](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Cultural_history/convert_to_csv.ipynb)
 
 * Several [analyses](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Cultural_history/births_deaths.ipynb) of the dataset
