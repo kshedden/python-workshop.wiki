@@ -15,6 +15,6 @@ Here are the libraries we will discuss in this workshop:
 
 * __Statsmodels__ (http://statsmodels.sourceforge.net): statistical models and data analysis tools
 
-* __Numpy__ (http://www.numpy.org): array processing and linear algebra, front end to a subset of Lapack, provides functionality similar to Matlab and R (but with some different syntax).
+* __Numpy__ (http://www.numpy.org): array processing and linear algebra, front end to a subset of Lapack, provides matrix algebra functionality similar to Matlab and R (but with some different syntax).
 
 * __Scipy__ (http://www.scipy.org): numerical routines such as integration, optimization, and special functions
