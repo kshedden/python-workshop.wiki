@@ -2,7 +2,7 @@
 * [[Announcement|Announcement: Arc CSCAR Python workshop]]
 * [[Home]]
 * [[Prerequisites|What you should know before attending]]
-* [[Overview of the core Python language]]
+* [[Core Python|Overview of the core Python language]]
 * [[Overview of libraries]]
 * [[Overview of tools]]
 * [[Installation|Installing the scientific Python stack]]
