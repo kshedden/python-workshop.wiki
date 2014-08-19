@@ -1,4 +1,10 @@
 # Python for data management and analysis
-* [[Announcement: Arc CSCAR Python workshop]]
+* [[Announcement|Announcement: Arc CSCAR Python workshop]]
 * [[Home]]
+* [[Prerequisites]]
 * [[Overview of the core Python language]]
+* [[Overview of libraries]]
+* [[Overview of tools]]
+* [[Installation]]
+* [[Python in the cloud]]
+* [[Notebooks]]
