@@ -1,4 +1,4 @@
-# Python for data management and analysis
+# Contents
 * [[Announcement|Announcement: Arc CSCAR Python workshop]]
 * [[Home]]
 * [[Prerequisites|What you should know before attending]]
