@@ -55,4 +55,4 @@ The raw data are available from the supplementary materials of [this](http://www
 
 The raw data are available [here](ftp://ftp.ncdc.noaa.gov/pub/data/ghcn/daily/).
 
-* [Script](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/NCDC/annual_series.ipynb) to generate plot of annual series
+* [Script](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/NCDC/annual_series.ipynb) to generate plots of annual series
