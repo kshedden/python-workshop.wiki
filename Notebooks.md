@@ -51,3 +51,8 @@ The raw data are available from the supplementary materials of [this](http://www
 
 * Several [analyses](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Cultural_history/births_deaths.ipynb) of the dataset
 
+## Global Surface Network weather data
+
+The raw data are available [here](ftp://ftp.ncdc.noaa.gov/pub/data/ghcn/daily/).
+
+* [Script](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/NCDC/annual_series.ipynb) to generate plot of annual series
