@@ -7,7 +7,7 @@ __This site contains the materials used in a three-day workshop for University o
 
 ## Schedule
 
-On day 1, we will give a brief overview of the core Python language, libraries, and tools, discuss how to install the Python stack on a computer, and demonstrate using Python in the cloud.  We will then walk through a complete basic data analysis using the Medicare payment data.
+On day 1, we will give a brief overview of the core Python language, libraries, and tools, discuss how to install the Python stack on a computer, and demonstrate using Python in the cloud.  We will then walk through a complete basic data analysis.
 
 Days 2 and 3 will progress through a series of case studies drawn from [our collection](Notebooks).
 
