@@ -49,7 +49,7 @@ The raw data are available from the supplementary materials of [this](http://www
 
 * Small data conversion [script](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Cultural_history/convert_to_csv.ipynb)
 
-* Several [analyses](http://nbviewer.ipython.org/github/kshedden/python-workshop/blob/master/Cultural_history/births_deaths.ipynb) of the dataset
+* Several [analyses](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/p4yki3aq1f8l6hl3cuhc1a880vk7qtnc.ipynb)
 
 ## Global Surface Network weather data
 
