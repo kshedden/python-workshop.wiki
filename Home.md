@@ -3,6 +3,8 @@ Python for data management and analysis
 
 __Time/location__: The workshop will be held 2/10, 2/11, and 2/12 from 4-6pm each day, in the Rackham common room (lower level west of the Rackham Building)
 
+__Note__: Workshop materials are being migrated to [this site](http://kshedden.github.io) the notebooks here may not be up to date.
+
 __This site contains the materials used in a three-day workshop for University of Michigan researchers co-sponsored by CSCAR (http://cscar.research.umich.edu) and ARC (http://arc.research.umich.edu).__
 
 ## Schedule
